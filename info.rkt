@@ -3,5 +3,6 @@
 (define collection 'multi)
 (define deps '("lux"
                "base"))
-(define build-deps '("racket-doc"
+(define build-deps '("charterm"
+                     "racket-doc"
                      "scribble-lib"))
